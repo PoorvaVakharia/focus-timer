@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+    background-color: #f0f4f8;
+}
+#notification {
+    display: none;
+    margin-top: 50px;
+    padding: 20px;
+    background: #fff;
+    border: 2px solid #0078d7;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#yesBtn {
+    background-color: #4CAF50;
+    color: white;
+}
+#noBtn {
+    background-color: #f44336;
+    color: white;
+}
+#intervalDisplay {
+    margin-top: 30px;
+    font-size: 18px;
+    color: #333;
+}
